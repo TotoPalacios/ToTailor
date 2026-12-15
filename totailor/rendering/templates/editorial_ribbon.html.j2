@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{{ cv.personal.full_name }} — {{ cv.target_role }}</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0;
+    }
+
+    :root {
+      --primary-red: #E31B23;
+      --pure-white: #FFFFFF;
+      --rich-black: #111111;
+      --deep-crimson: #7C0808;
+      --warm-stone: #BFBFA8;
+      --warm-stone-tint: rgba(191, 191, 168, 0.22);
+      --olive-charcoal: #2B2B1F;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    html, body {
+      width: 8.5in;
+      height: 10.98in;
+      background: var(--pure-white);
+      color: var(--rich-black);
+      font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      font-size: 9pt;
+      line-height: 1.38;
+    }
+
+    .page {
+      position: relative;
+      width: 8.5in;
+      height: 10.98in;
+      display: grid;
+      grid-template-columns: 2.48in 1fr;
+      grid-template-rows: 1.24in 1fr;
+      background: var(--pure-white);
+      overflow: hidden;
+    }
+
+    /* ---------- TOP MASTHEAD WITH LAYERED DIAGONAL RIBBONS ---------- */
+    .masthead {
+      grid-column: 1 / 3;
+      grid-row: 1;
+      position: relative;
+      background: var(--rich-black);
+      color: var(--pure-white);
+      padding: 0.24in 0.42in 0.20in 0.36in;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+      border-bottom: 4px solid var(--primary-red);
+    }
+
+    .masthead-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .masthead-content {
+      position: relative;
+      z-index: 2;
+      max-width: 5.55in;
+    }
+
+    .candidate-name {
+      font-size: 24pt;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.02;
+      color: var(--pure-white);
+      text-transform: uppercase;
+    }
+
+    .headline {
+      margin-top: 5px;
+      font-size: 9.2pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--warm-stone);
+      text-transform: uppercase;
+    }
+
+    .pillar-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 7px;
+    }
+
+    .pillar-tag {
+      display: inline-block;
+      padding: 1.5px 7px;
+      background: rgba(227, 27, 35, 0.92);
+      color: var(--pure-white);
+      font-size: 6.9pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-left: 2.5px solid var(--pure-white);
+    }
+
+    /* ---------- LEFT ARCHITECTURAL RAIL ---------- */
+    .sidebar {
+      grid-column: 1;
+      grid-row: 2;
+      background: var(--warm-stone-tint);
+      border-right: 1.5px solid var(--warm-stone);
+      padding: 0.22in 0.24in 0.24in 0.32in;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      position: relative;
+    }
+
+    .sidebar-section-title {
+      font-size: 8.1pt;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--deep-crimson);
+      border-bottom: 2px solid var(--primary-red);
+      padding-bottom: 3px;
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .sidebar-section-title::after {
+      content: "";
+      width: 11px;
+      height: 5.5px;
+      background: var(--primary-red);
+      transform: skewX(-24deg);
+      display: inline-block;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+      font-size: 8.1pt;
+      color: var(--rich-black);
+    }
+
+    .contact-item {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.24;
+    }
+
+    .contact-label {
+      font-size: 6.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--deep-crimson);
+    }
+
+    .contact-val {
+      color: var(--rich-black);
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    .skill-group {
+      margin-bottom: 7px;
+    }
+
+    .skill-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-cat {
+      font-size: 7.2pt;
+      font-weight: 800;
+      color: var(--olive-charcoal);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 3.5px;
+    }
+
+    .skill-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3.5px;
+    }
+
+    .skill-badge {
+      background: var(--pure-white);
+      border: 1px solid var(--warm-stone);
+      border-left: 2.5px solid var(--primary-red);
+      color: var(--rich-black);
+      font-size: 7.35pt;
+      font-weight: 600;
+      padding: 1.5px 5.5px;
+      border-radius: 1px;
+      line-height: 1.25;
+    }
+
+    .edu-item {
+      margin-bottom: 5px;
+    }
+
+    .edu-degree {
+      font-size: 8.3pt;
+      font-weight: 800;
+      color: var(--rich-black);
+      line-height: 1.25;
+    }
+
+    .edu-school {
+      font-size: 7.9pt;
+      font-weight: 700;
+      color: var(--deep-crimson);
+      margin-top: 1px;
+    }
+
+    .edu-meta {
+      font-size: 7.3pt;
+      color: var(--olive-charcoal);
+      margin-top: 1px;
+    }
+
+    .cert-list, .lang-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+    }
+
+    .cert-item {
+      font-size: 7.65pt;
+      line-height: 1.26;
+      padding-left: 8px;
+      border-left: 2px solid var(--deep-crimson);
+    }
+
+    .cert-name {
+      font-weight: 700;
+      color: var(--rich-black);
+    }
+
+    .cert-meta {
+      font-size: 7pt;
+      color: var(--olive-charcoal);
+    }
+
+    .lang-item {
+      font-size: 7.75pt;
+      font-weight: 600;
+      color: var(--rich-black);
+    }
+
+    /* ---------- MAIN EDITORIAL CANVAS ---------- */
+    .main {
+      grid-column: 2;
+      grid-row: 2;
+      background: var(--pure-white);
+      padding: 0.22in 0.38in 0.26in 0.28in;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      position: relative;
+    }
+
+    .summary-box {
+      background: rgba(191, 191, 168, 0.16);
+      border-left: 4px solid var(--primary-red);
+      padding: 8px 11px;
+      font-size: 8.55pt;
+      line-height: 1.4;
+      color: var(--rich-black);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6.5px;
+      border-bottom: 1.5px solid var(--rich-black);
+      padding-bottom: 3px;
+    }
+
+    .section-slash {
+      width: 9px;
+      height: 11px;
+      background: var(--primary-red);
+      transform: skewX(-22deg);
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 9.4pt;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--rich-black);
+    }
+
+    .exp-block {
+      margin-bottom: 8.5px;
+    }
+
+    .exp-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .exp-role {
+      font-size: 9.25pt;
+      font-weight: 800;
+      color: var(--rich-black);
+      line-height: 1.2;
+    }
+
+    .exp-dates {
+      font-size: 7.7pt;
+      font-weight: 700;
+      color: var(--deep-crimson);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .exp-sub {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-top: 1px;
+      margin-bottom: 3px;
+    }
+
+    .exp-company {
+      font-size: 8.3pt;
+      font-weight: 700;
+      color: var(--primary-red);
+    }
+
+    .exp-location {
+      font-size: 7.5pt;
+      color: var(--olive-charcoal);
+      font-weight: 500;
+    }
+
+    .bullet-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+    }
+
+    .bullet-item {
+      position: relative;
+      padding-left: 11px;
+      font-size: 8.15pt;
+      line-height: 1.33;
+      color: var(--rich-black);
+    }
+
+    .bullet-item::before {
+      content: "";
+      position: absolute;
+      left: 1px;
+      top: 5.2px;
+      width: 4.2px;
+      height: 4.2px;
+      background: var(--primary-red);
+      transform: rotate(45deg);
+    }
+
+    .proj-block {
+      margin-bottom: 6px;
+    }
+
+    .proj-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .proj-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+
+    .proj-name {
+      font-size: 8.65pt;
+      font-weight: 800;
+      color: var(--rich-black);
+    }
+
+    .proj-tech {
+      font-size: 7.1pt;
+      font-weight: 700;
+      color: var(--deep-crimson);
+      background: var(--warm-stone-tint);
+      padding: 1px 6px;
+      border-radius: 1px;
+      white-space: nowrap;
+    }
+
+    .footer-ribbon {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 1.6in;
+      height: 0.30in;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    body.compact-mode .page {
+      grid-template-rows: 1.12in 1fr;
+    }
+    body.compact-mode .sidebar {
+      padding: 0.16in 0.20in 0.18in 0.28in;
+      gap: 9px;
+    }
+    body.compact-mode .main {
+      padding: 0.16in 0.34in 0.20in 0.24in;
+      gap: 8px;
+    }
+    body.compact-mode .bullet-item {
+      font-size: 7.8pt;
+      line-height: 1.26;
+    }
+    body.compact-mode .exp-block {
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body class="{{ 'compact-mode' if compact else '' }}">
+  <div class="page">
+    <header class="masthead">
+      <svg class="masthead-svg" viewBox="0 0 850 125" preserveAspectRatio="none">
+        <rect x="0" y="0" width="850" height="125" fill="#111111" />
+        <polygon points="565,0 850,0 850,125 505,125" fill="#7C0808" />
+        <polygon points="630,0 850,0 850,125 568,125" fill="#E31B23" />
+        <polygon points="692,0 707,0 645,125 630,125" fill="#FFFFFF" />
+        <polygon points="738,0 850,0 850,125 676,125" fill="#7C0808" opacity="0.78" />
+        <polygon points="606,0 611,0 549,125 544,125" fill="#BFBFA8" />
+      </svg>
+
+      <div class="masthead-content">
+        <h1 class="candidate-name">{{ cv.personal.full_name }}</h1>
+        <div class="headline">{{ cv.headline }}</div>
+        {% if cv.selected_pillars %}
+        <div class="pillar-strip">
+          {% for pillar in cv.selected_pillars[:4] %}
+          <span class="pillar-tag">{{ pillar }}</span>
+          {% endfor %}
+        </div>
+        {% endif %}
+      </div>
+    </header>
+
+    <aside class="sidebar">
+      <section>
+        <div class="sidebar-section-title">Contact</div>
+        <ul class="contact-list">
+          {% if cv.personal.email %}
+          <li class="contact-item">
+            <span class="contact-label">Email</span>
+            <span class="contact-val">{{ cv.personal.email }}</span>
+          </li>
+          {% endif %}
+          {% if cv.personal.phone %}
+          <li class="contact-item">
+            <span class="contact-label">Phone</span>
+            <span class="contact-val">{{ cv.personal.phone }}</span>
+          </li>
+          {% endif %}
+          {% if cv.personal.location %}
+          <li class="contact-item">
+            <span class="contact-label">Location</span>
+            <span class="contact-val">{{ cv.personal.location }}</span>
+          </li>
+          {% endif %}
+          {% if cv.personal.linkedin %}
+          <li class="contact-item">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-val">{{ cv.personal.linkedin }}</span>
+          </li>
+          {% endif %}
+          {% if cv.personal.github %}
+          <li class="contact-item">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-val">{{ cv.personal.github }}</span>
+          </li>
+          {% endif %}
+          {% if cv.personal.website %}
+          <li class="contact-item">
+            <span class="contact-label">Portfolio</span>
+            <span class="contact-val">{{ cv.personal.website }}</span>
+          </li>
+          {% endif %}
+        </ul>
+      </section>
+
+      <section>
+        <div class="sidebar-section-title">Core Capabilities</div>
+        {% for group in cv.skill_groups %}
+        <div class="skill-group">
+          <div class="skill-cat">{{ group.category }}</div>
+          <div class="skill-badges">
+            {% for skill in group.skills %}
+            <span class="skill-badge">{{ skill }}</span>
+            {% endfor %}
+          </div>
+        </div>
+        {% endfor %}
+      </section>
+
+      {% if cv.education %}
+      <section>
+        <div class="sidebar-section-title">Education</div>
+        {% for edu in cv.education %}
+        <div class="edu-item">
+          <div class="edu-degree">{{ edu.degree }}{% if edu.field %} in {{ edu.field }}{% endif %}</div>
+          <div class="edu-school">{{ edu.institution }}</div>
+          <div class="edu-meta">
+            {{ edu.graduation_date }}{% if edu.gpa %} &bull; GPA {{ edu.gpa }}{% endif %}{% if edu.honors %} &bull; {{ edu.honors }}{% endif %}
+          </div>
+        </div>
+        {% endfor %}
+      </section>
+      {% endif %}
+
+      {% if cv.certifications %}
+      <section>
+        <div class="sidebar-section-title">Certifications</div>
+        <ul class="cert-list">
+          {% for cert in cv.certifications %}
+          <li class="cert-item">
+            <div class="cert-name">{{ cert.name }}</div>
+            <div class="cert-meta">{{ cert.issuer }}{% if cert.date %} ({{ cert.date }}){% endif %}</div>
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+
+      {% if cv.languages %}
+      <section>
+        <div class="sidebar-section-title">Languages</div>
+        <ul class="lang-list">
+          {% for lang in cv.languages %}
+          <li class="lang-item">{{ lang }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+    </aside>
+
+    <main class="main">
+      <section class="summary-box">
+        {{ cv.professional_summary }}
+      </section>
+
+      {% if cv.experiences %}
+      <section>
+        <div class="section-header">
+          <span class="section-slash"></span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+
+        {% for exp in cv.experiences %}
+        <article class="exp-block">
+          <div class="exp-header">
+            <div class="exp-role">{{ exp.role }}</div>
+            <div class="exp-dates">{{ exp.start_date }} &ndash; {{ exp.end_date }}</div>
+          </div>
+          <div class="exp-sub">
+            <div class="exp-company">{{ exp.company }}</div>
+            {% if exp.location %}
+            <div class="exp-location">{{ exp.location }}</div>
+            {% endif %}
+          </div>
+          <ul class="bullet-list">
+            {% for bullet in exp.bullets %}
+            <li class="bullet-item">{{ bullet.text }}</li>
+            {% endfor %}
+          </ul>
+        </article>
+        {% endfor %}
+      </section>
+      {% endif %}
+
+      {% if cv.projects %}
+      <section>
+        <div class="section-header">
+          <span class="section-slash"></span>
+          <h2 class="section-title">Selected Projects</h2>
+        </div>
+
+        {% for proj in cv.projects %}
+        <article class="proj-block">
+          <div class="proj-header">
+            <div class="proj-name">
+              {{ proj.name }}{% if proj.date %} <span style="font-weight:600;color:#7C0808;font-size:7.6pt;">({{ proj.date }})</span>{% endif %}
+            </div>
+            {% if proj.technologies %}
+            <div class="proj-tech">{{ proj.technologies[:4] | join(" · ") }}</div>
+            {% endif %}
+          </div>
+          <ul class="bullet-list">
+            {% for bullet in proj.bullets %}
+            <li class="bullet-item">{{ bullet.text }}</li>
+            {% endfor %}
+          </ul>
+        </article>
+        {% endfor %}
+      </section>
+      {% endif %}
+    </main>
+
+    <svg class="footer-ribbon" viewBox="0 0 160 30" preserveAspectRatio="none">
+      <polygon points="32,30 160,30 160,0 52,0" fill="#7C0808" />
+      <polygon points="58,30 160,30 160,0 78,0" fill="#E31B23" />
+      <polygon points="98,30 108,30 128,0 118,0" fill="#FFFFFF" />
+    </svg>
+  </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+Company: Apex Treasury & FinOps
+Role: Head of Financial Operations & Automation
+Location: New York, NY / Remote
+
+About the Role:
+Apex Treasury is seeking an operational and analytical leader to scale our FinOps, vendor procurement, and automated financial close infrastructure. You will manage cross-functional workflows spanning Treasury, Accounting, and Data teams.
+
+Responsibilities:
+- Lead month-end close automation, multi-currency FX reporting, and ledger reconciliation across global payment rails.
+- Own operational SLA & incident management runbooks, KPI scorecards, and vendor & procurement ops negotiations.
+- Partner with the CFO on unit economics & FP&A modeling, forecasting, and Snowflake/SQL reporting automation.
+- Coach and mentor a growing operations & systems team while maintaining SOX & audit compliance.
+
+Requirements:
+- 5+ years in FinOps, Financial Operations, or Revenue Operations within fintech or high-growth SaaS.
+- Strong SQL and Python skills for financial modeling, reconciliation, and workflow automation.
+- Demonstrated financial impact (cost savings, margin recovery, or close cycle reduction).
+- Experience managing vendors, SLAs, and cross-functional leadership with Finance executives.
+
+Nice to Have:
+- CFA or formal Operations Research / Finance background.
+- Experience with Looker, dbt, or NetSuite ERP integrations.

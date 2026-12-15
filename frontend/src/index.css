@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", "Consolas", ui-monospace, monospace;
+
+  --color-app-frame: var(--app-frame);
+  --color-background: var(--workspace);
+  --color-workspace: var(--workspace);
+  --color-foreground: var(--text-primary);
+  --color-card: var(--surface-1);
+  --color-card-foreground: var(--text-primary);
+  --color-surface-1: var(--surface-1);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-stage: var(--stage-bg);
+
+  --color-primary: var(--brand);
+  --color-primary-foreground: #ffffff;
+  --color-crimson: var(--brand-crimson);
+  --color-stone: var(--warm-stone);
+
+  --color-secondary: var(--surface-2);
+  --color-secondary-foreground: var(--text-primary);
+  --color-muted: var(--surface-2);
+  --color-muted-foreground: var(--text-secondary);
+  --color-subtle-foreground: var(--text-tertiary);
+
+  --color-border: var(--border-default);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+}
+
+/* ==========================================================================
+   DARK THEME — "Carbon Obsidian" (Linear-grade stepped luminance + Warm Stone)
+   Brand Foundation: #111111, #2B2B1F, #BFBFA8, #E31B23, #7C0808, #FFFFFF
+   ========================================================================== */
+:root,
+html.dark {
+  color-scheme: dark;
+  --app-frame: #090907;
+  --workspace: #11110e;
+  --surface-1: #171713;
+  --surface-2: #1f1f19;
+  --surface-3: #292920;
+  --stage-bg: #0c0c0a;
+  --stage-dot: rgba(191, 191, 168, 0.11);
+
+  --border-subtle: rgba(191, 191, 168, 0.07);
+  --border-default: rgba(191, 191, 168, 0.13);
+  --border-strong: rgba(191, 191, 168, 0.24);
+
+  --text-primary: #f5f5f2;
+  --text-secondary: #bfbfa8;
+  --text-tertiary: #7d7d6b;
+
+  --brand: #e31b23;
+  --brand-crimson: #7c0808;
+  --brand-soft: rgba(227, 27, 35, 0.13);
+  --brand-text: #ff6b70;
+  --warm-stone: #bfbfa8;
+
+  --paper-shadow: 0 2px 10px rgba(0, 0, 0, 0.35), 0 24px 64px rgba(0, 0, 0, 0.62);
+}
+
+/* ==========================================================================
+   LIGHT THEME — "Stone & Ink" (Warm Archival Frame + Pure White Sheets)
+   Brand Foundation: #FFFFFF, #BFBFA8, #111111, #2B2B1F, #E31B23, #7C0808
+   ========================================================================== */
+html.light {
+  color-scheme: light;
+  --app-frame: #e7e5dc;
+  --workspace: #faf9f5;
+  --surface-1: #ffffff;
+  --surface-2: #f1f0e8;
+  --surface-3: #e5e3d8;
+  --stage-bg: #eceae0;
+  --stage-dot: rgba(43, 43, 31, 0.12);
+
+  --border-subtle: rgba(43, 43, 31, 0.07);
+  --border-default: rgba(43, 43, 31, 0.13);
+  --border-strong: rgba(43, 43, 31, 0.25);
+
+  --text-primary: #111111;
+  --text-secondary: #3f3f30;
+  --text-tertiary: #747462;
+
+  --brand: #dc1820;
+  --brand-crimson: #7c0808;
+  --brand-soft: rgba(227, 27, 35, 0.09);
+  --brand-text: #b81118;
+  --warm-stone: #bfbfa8;
+
+  --paper-shadow: 0 1px 4px rgba(17, 17, 17, 0.06), 0 18px 44px rgba(43, 43, 31, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--app-frame);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  letter-spacing: -0.011em;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Architectural drafting dot-matrix stage */
+.stage-grid {
+  background-color: var(--stage-bg);
+  background-image: radial-gradient(var(--stage-dot) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+/* Precision native select options styling */
+select option {
+  background-color: var(--surface-1);
+  color: var(--text-primary);
+}
+
+/* Ultra-slim unobtrusive scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(191, 191, 168, 0.22);
+  border-radius: 9999px;
+}
+html.light ::-webkit-scrollbar-thumb {
+  background: rgba(43, 43, 31, 0.18);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(191, 191, 168, 0.4);
+}

@@ -1,0 +1,345 @@
+schema_version: "1.0"
+
+personal:
+  first_name: "Elena"
+  last_name: "Vance"
+  headline: "Senior Data & Operations Automation Engineer | FinTech Systems"
+  email: "elena.vance@example.com"
+  phone: "+1 (415) 555-0194"
+  location: "San Francisco, CA"
+  linkedin: "linkedin.com/in/elenavance-demo"
+  github: "github.com/elenavance-demo"
+  website: "elenavance.dev"
+  work_authorization: "US Citizen"
+
+pillars:
+  - data
+  - automation
+  - finance
+  - operations
+  - management
+
+summary_angles:
+  default: >
+    Data and automation engineer with 7+ years turning fragmented financial and operational
+    workflows into resilient Python pipelines, automated reconciliation engines, and executive analytics
+    that cut manual overhead by up to 78% across high-growth fintech teams.
+  technical: >
+    Senior Data & Automation Engineer specializing in Python, SQL, Airflow, and event-driven
+    ETL pipelines. Built automated ledger reconciliation, anomaly detection, and CI/CD data quality
+    platforms processing $420M+ in annual transaction volume at 99.95% SLA.
+  business: >
+    Operations-focused technology leader bridging engineering, finance, and executive strategy.
+    Delivered $1.4M+ in verified annual cost savings by replacing manual month-end close, vendor
+    ops, and compliance reporting with self-healing automated workflows.
+  finance: >
+    FinTech Systems & Revenue Operations specialist combining Python data engineering with deep
+    reconciliation, treasury, and unit-economics expertise. Automated multi-currency settlement
+    audits and reduced quarterly close cycles from 11 days to 3 days.
+
+skills:
+  - name: "Python"
+    category: "Languages & Data"
+    pillars: ["data", "automation", "finance"]
+    proficiency: "expert"
+    aliases: ["py", "python3", "pandas", "pydantic"]
+  - name: "SQL"
+    category: "Languages & Data"
+    pillars: ["data", "finance", "operations"]
+    proficiency: "expert"
+    aliases: ["postgresql", "postgres", "snowflake sql", "bigquery"]
+  - name: "Apache Airflow"
+    category: "Automation & Pipelines"
+    pillars: ["data", "automation", "operations"]
+    proficiency: "expert"
+    aliases: ["airflow", "dag", "workflow orchestration"]
+  - name: "dbt"
+    category: "Languages & Data"
+    pillars: ["data", "finance"]
+    proficiency: "advanced"
+    aliases: ["dbt core", "dbt cloud", "data build tool"]
+  - name: "Snowflake"
+    category: "Cloud & Infrastructure"
+    pillars: ["data", "finance"]
+    proficiency: "advanced"
+    aliases: ["snowflake data cloud"]
+  - name: "FastAPI"
+    category: "Automation & Pipelines"
+    pillars: ["automation", "data"]
+    proficiency: "advanced"
+    aliases: ["rest api", "apis", "microservices"]
+  - name: "Docker"
+    category: "Cloud & Infrastructure"
+    pillars: ["automation", "data"]
+    proficiency: "advanced"
+    aliases: ["containers", "docker compose"]
+  - name: "Terraform"
+    category: "Cloud & Infrastructure"
+    pillars: ["automation", "operations"]
+    proficiency: "proficient"
+    aliases: ["iac", "infrastructure as code"]
+  - name: "AWS"
+    category: "Cloud & Infrastructure"
+    pillars: ["data", "automation", "operations"]
+    proficiency: "advanced"
+    aliases: ["amazon web services", "s3", "lambda", "ecs"]
+  - name: "GitHub Actions"
+    category: "Automation & Pipelines"
+    pillars: ["automation", "operations"]
+    proficiency: "advanced"
+    aliases: ["ci/cd", "cicd"]
+  - name: "Financial Reconciliation"
+    category: "Finance & Ops"
+    pillars: ["finance", "operations"]
+    proficiency: "expert"
+    aliases: ["ledger reconciliation", "month-end close", "reconciliation"]
+  - name: "Stripe & Payment Rails"
+    category: "Finance & Ops"
+    pillars: ["finance", "automation"]
+    proficiency: "advanced"
+    aliases: ["stripe", "ach", "sepa", "payment processing"]
+  - name: "Unit Economics & FP&A"
+    category: "Finance & Ops"
+    pillars: ["finance", "management"]
+    proficiency: "advanced"
+    aliases: ["fp&a", "financial modeling", "forecasting", "pnl"]
+  - name: "Looker & BI Dashboards"
+    category: "Languages & Data"
+    pillars: ["data", "management", "finance"]
+    proficiency: "advanced"
+    aliases: ["looker", "tableau", "power bi", "bi"]
+  - name: "SLA & Incident Management"
+    category: "Leadership & Process"
+    pillars: ["operations", "management"]
+    proficiency: "advanced"
+    aliases: ["incident response", "runbooks", "sre ops"]
+  - name: "Cross-Functional Leadership"
+    category: "Leadership & Process"
+    pillars: ["management", "operations"]
+    proficiency: "advanced"
+    aliases: ["stakeholder management", "team lead", "mentoring"]
+  - name: "Vendor & Procurement Ops"
+    category: "Leadership & Process"
+    pillars: ["operations", "finance", "management"]
+    proficiency: "proficient"
+    aliases: ["vendor management", "procurement"]
+  - name: "SOX & Audit Compliance"
+    category: "Finance & Ops"
+    pillars: ["finance", "operations"]
+    proficiency: "advanced"
+    aliases: ["sox", "audit", "internal controls", "compliance"]
+
+experiences:
+  - id: "exp_meridian_lead"
+    company: "Meridian Pay"
+    role: "Lead Data & Automation Engineer"
+    location: "San Francisco, CA"
+    start_date: "2023-03"
+    end_date: "Present"
+    pillars: ["data", "automation", "finance", "management"]
+    seniority_level: "lead"
+    technologies: ["Python", "Apache Airflow", "Snowflake", "dbt", "FastAPI", "AWS", "Stripe"]
+    summary: "Led a 5-person automation and revenue-data squad supporting $420M+ annual payment volume."
+    achievements:
+      - id: "ach_meridian_recon"
+        pillars: ["automation", "finance", "data"]
+        keywords: ["python", "airflow", "stripe", "reconciliation", "snowflake", "ledger"]
+        impact_score: 4.9
+        variants:
+          technical: "Architected an event-driven Python and Airflow ledger reconciliation pipeline matching 1.8M monthly Stripe and ACH records against Snowflake in under 14 minutes with 99.95% SLA."
+          business: "Eliminated 160 hours/month of manual finance operations by automating multi-rail settlement reconciliation across $420M in annual transaction volume."
+          financial: "Recovered $310K in unbilled processor discrepancies and shortened month-end financial close from 11 business days to 3 days via automated ledger checks."
+      - id: "ach_meridian_dbt"
+        pillars: ["data", "finance", "operations"]
+        keywords: ["dbt", "sql", "snowflake", "data quality", "looker", "sox"]
+        impact_score: 4.5
+        variants:
+          technical: "Standardized 95+ Snowflake models in dbt with automated schema contracts and freshness tests, cutting warehouse query compute costs by 34%."
+          business: "Unified executive revenue and churn reporting across Finance and Product teams, reducing ad-hoc analyst requests by 52%."
+          financial: "Established SOX-compliant audit lineage across 95+ financial dbt models while reducing annual Snowflake warehouse spend by $145K."
+      - id: "ach_meridian_team"
+        pillars: ["management", "operations", "automation"]
+        keywords: ["mentoring", "ci/cd", "github actions", "incident response", "leadership"]
+        impact_score: 4.3
+        variants:
+          technical: "Built GitHub Actions CI/CD data-testing gates and automated PagerDuty runbooks for a 5-engineer squad, reducing production pipeline incidents by 64%."
+          business: "Managed and mentored a 5-person automation engineering team, instituting sprint SLAs that boosted on-time stakeholder delivery from 71% to 96%."
+          leadership: "Scaled a cross-functional 5-person data automation pod partnering directly with CFO and VP Engineering to prioritize $1.1M in annual efficiency initiatives."
+      - id: "ach_meridian_anomaly"
+        pillars: ["data", "finance", "automation"]
+        keywords: ["python", "fastapi", "aws", "lambda", "fraud", "monitoring"]
+        impact_score: 4.4
+        variants:
+          technical: "Deployed a FastAPI and AWS Lambda settlement anomaly detector flagging fee spikes and duplicate payouts within 90 seconds of ingestion."
+          business: "Prevented $180K in erroneous vendor overpayments during peak Q4 volume through real-time automated payout guardrails."
+          financial: "Protected gross margin by catching payment processor fee misconfigurations in 90 seconds, saving $180K in recoverable settlement leakage."
+
+  - id: "exp_kestrel_ops"
+    company: "Kestrel Logistics Tech"
+    role: "Senior Operations & Automation Specialist"
+    location: "Austin, TX"
+    start_date: "2020-06"
+    end_date: "2023-02"
+    pillars: ["operations", "automation", "data", "finance"]
+    seniority_level: "senior"
+    technologies: ["Python", "SQL", "Docker", "AWS", "Looker", "Terraform"]
+    summary: "Owned operational tooling, billing automation, and carrier cost analytics across 14 regional hubs."
+    achievements:
+      - id: "ach_kestrel_invoice"
+        pillars: ["automation", "finance", "operations"]
+        keywords: ["python", "sql", "docker", "billing", "invoicing", "automation"]
+        impact_score: 4.6
+        variants:
+          technical: "Containerized a Python and PostgreSQL carrier invoice ingestion engine parsing 45K monthly PDF/EDI bills with 98.7% automated match accuracy."
+          business: "Cut carrier invoice processing turnaround from 9 days to 6 hours across 14 regional hubs, freeing 3 FTEs for strategic vendor negotiations."
+          financial: "Identified $540K in annual duplicate freight surcharges by automating 45K monthly invoice audits against contracted rate tables."
+      - id: "ach_kestrel_sla"
+        pillars: ["operations", "data", "management"]
+        keywords: ["looker", "sql", "kpi", "sla", "dashboards", "operations"]
+        impact_score: 4.2
+        variants:
+          technical: "Built near-real-time Looker operational telemetry backed by materialized PostgreSQL views tracking hub throughput and SLA breaches."
+          business: "Improved on-time regional dispatch SLA from 87.4% to 95.8% within two quarters by surfacing bottleneck alerts to hub directors."
+          leadership: "Aligned 14 regional operations managers around a single weekly KPI scorecard, lifting fleet utilization by 11%."
+      - id: "ach_kestrel_vendor"
+        pillars: ["operations", "finance", "management"]
+        keywords: ["vendor management", "procurement", "rfp", "cost reduction"]
+        impact_score: 4.0
+        variants:
+          technical: "Modeled multi-tier carrier rate sensitivity in Python to benchmark 28 regional logistics contracts during annual RFP cycles."
+          business: "Renegotiated 28 carrier SLAs using empirical transit-delay data, reducing late-delivery credits by 41%."
+          financial: "Delivered $420K in annual freight margin savings by consolidating low-utilization routes identified through rate-table modeling."
+
+  - id: "exp_veridian_analyst"
+    company: "Veridian Capital Partners"
+    role: "Financial Data & Systems Analyst"
+    location: "New York, NY"
+    start_date: "2018-08"
+    end_date: "2020-05"
+    pillars: ["finance", "data", "automation"]
+    seniority_level: "mid"
+    technologies: ["Python", "SQL", "Snowflake", "Excel", "Power BI"]
+    summary: "Automated portfolio valuation pipelines and quarterly LP reporting for a $1.2B mid-market fund."
+    achievements:
+      - id: "ach_veridian_close"
+        pillars: ["finance", "automation", "data"]
+        keywords: ["python", "sql", "financial modeling", "fp&a", "reporting"]
+        impact_score: 4.3
+        variants:
+          technical: "Replaced 18 legacy VBA workbooks with a modular Python and SQL portfolio ingestion pipeline validating 32 portfolio company trial balances."
+          business: "Reduced quarterly LP reporting preparation time by 70%, enabling analysts to expand coverage to 8 additional portfolio companies."
+          financial: "Standardized EBITDA and working-capital bridges across $1.2B in fund AUM, eliminating reconciliation variances during external audits."
+      - id: "ach_veridian_fx"
+        pillars: ["finance", "data"]
+        keywords: ["python", "fx", "treasury", "risk", "analytics"]
+        impact_score: 3.9
+        variants:
+          technical: "Automated daily multi-currency FX exposure aggregation via Python REST connectors and SQL snapshots."
+          business: "Provided Treasury partners with daily mark-to-market currency exposure briefs ahead of committee reviews."
+          financial: "Quantified EUR/GBP hedge sensitivity across 12 portfolio holdings, supporting $65M in quarterly hedging decisions."
+
+  - id: "exp_northstar_intern"
+    company: "Northstar Analytics"
+    role: "Junior Business Operations Analyst"
+    location: "Boston, MA"
+    start_date: "2017-06"
+    end_date: "2018-07"
+    pillars: ["operations", "data"]
+    seniority_level: "entry"
+    technologies: ["SQL", "Python", "Tableau"]
+    summary: "Supported customer onboarding analytics and CRM data hygiene."
+    achievements:
+      - id: "ach_northstar_crm"
+        pillars: ["data", "operations"]
+        keywords: ["sql", "python", "crm", "data hygiene"]
+        impact_score: 3.4
+        variants:
+          technical: "Wrote Python deduplication scripts and SQL validation checks cleaning 85K CRM account records."
+          business: "Boosted outbound sales campaign deliverability by 22% by eliminating duplicate and stale CRM contacts."
+
+projects:
+  - id: "proj_ledgerflow"
+    name: "LedgerFlow Open-Source Recon Engine"
+    role: "Creator & Maintainer"
+    date: "2025"
+    url: "github.com/elenavance-demo/ledgerflow"
+    pillars: ["automation", "finance", "data"]
+    technologies: ["Python", "Pydantic", "DuckDB", "FastAPI"]
+    summary: "Zero-config Python and DuckDB reconciliation CLI matching CSV/Parquet bank statements against internal ledgers."
+    achievements:
+      - id: "ach_proj_ledgerflow"
+        pillars: ["automation", "finance", "data"]
+        keywords: ["python", "pydantic", "fastapi", "reconciliation", "duckdb"]
+        impact_score: 4.5
+        variants:
+          technical: "Built a Pydantic-validated matching engine processing 500K ledger rows in 1.8 seconds on DuckDB with deterministic audit trails."
+          business: "Adopted by 120+ finance engineers to automate startup month-end close checks without enterprise SaaS licensing."
+          financial: "Eliminates $25K+/yr in third-party reconciliation tooling costs for seed-to-Series-B fintech teams."
+
+  - id: "proj_opspulse"
+    name: "OpsPulse Incident & SLA Predictor"
+    role: "Lead Architect"
+    date: "2024"
+    url: "github.com/elenavance-demo/opspulse"
+    pillars: ["operations", "automation", "data"]
+    technologies: ["Python", "Airflow", "Docker", "PostgreSQL"]
+    summary: "Lightweight DAG telemetry analyzer forecasting SLA breach risk from queue backlog trends."
+    achievements:
+      - id: "ach_proj_opspulse"
+        pillars: ["operations", "automation", "data"]
+        keywords: ["airflow", "docker", "postgresql", "sla", "monitoring"]
+        impact_score: 4.0
+        variants:
+          technical: "Containerized a PostgreSQL and Airflow telemetry collector detecting upstream DAG latency drift 35 minutes prior to SLA breach."
+          business: "Cut on-call false-positive alerts by 48% while preserving 100% visibility into critical revenue pipelines."
+
+  - id: "proj_treasury_sim"
+    name: "CashRunway Scenario Simulator"
+    role: "Author"
+    date: "2023"
+    url: "github.com/elenavance-demo/cashrunway"
+    pillars: ["finance", "management"]
+    technologies: ["Python", "Pandas", "Looker"]
+    summary: "Monte Carlo cash-flow and hiring-plan sensitivity engine for FP&A teams."
+    achievements:
+      - id: "ach_proj_treasury"
+        pillars: ["finance", "management"]
+        keywords: ["fp&a", "financial modeling", "python", "forecasting"]
+        impact_score: 3.8
+        variants:
+          technical: "Implemented 10,000-trial vectorized Pandas cash-flow simulations modeling DSO variance and headcount ramp."
+          financial: "Enabled CFO scenario reviews comparing 6 hiring and burn trajectories in under 3 seconds."
+
+education:
+  - id: "edu_berkeley"
+    institution: "University of California, Berkeley"
+    degree: "B.S."
+    field: "Industrial Engineering & Operations Research"
+    location: "Berkeley, CA"
+    graduation_date: "2017"
+    gpa: "3.82/4.0"
+    honors: "Magna Cum Laude"
+    pillars: ["operations", "data", "finance"]
+    highlights:
+      - "Concentration in Stochastic Modeling & Financial Systems"
+
+certifications:
+  - id: "cert_aws_sa"
+    name: "AWS Certified Solutions Architect – Associate"
+    issuer: "Amazon Web Services"
+    date: "2024"
+    pillars: ["automation", "data", "operations"]
+  - id: "cert_dbt"
+    name: "dbt Analytics Engineering Certification"
+    issuer: "dbt Labs"
+    date: "2023"
+    pillars: ["data", "finance"]
+  - id: "cert_cfa_l1"
+    name: "CFA Level I Passed"
+    issuer: "CFA Institute"
+    date: "2020"
+    pillars: ["finance"]
+
+languages:
+  - "English (Native)"
+  - "Spanish (Professional Working)"

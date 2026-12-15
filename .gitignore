@@ -1,0 +1,40 @@
+# Private Personal Career Data (NEVER commit real personal career files)
+master_profile.yaml
+master_profile.yml
+master_profile.json
+profiles/private*
+*.private.yaml
+*.private.json
+
+# Generated Application Archives & Output PDFs
+applications/
+output/
+*.pdf
+.totailor_app_profile/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Python / Virtualenv / Caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Frontend Node dependencies
+frontend/node_modules/

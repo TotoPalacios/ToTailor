@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 354.0 64" width="1416" height="256" role="img" aria-label="ToTailor"><title>ToTailor</title><g transform="scale(0.66667)"><clipPath id="r"><rect width="96" height="96" rx="12"/></clipPath><g clip-path="url(#r)">
+  <rect width="96" height="96" fill="#111111"/>
+  <!-- folded page corner (the 1-page promise) -->
+  <polygon points="80,0 96,0 96,16" fill="#7C0808"/>
+  <polygon points="80,0 96,16 80,16" fill="#E31B23"/>
+  <!-- modular crossbar: three equal source modules -->
+  <rect x="14" y="26" width="20" height="14" fill="#FFFFFF"/>
+  <rect x="38" y="26" width="20" height="14" fill="#FFFFFF"/>
+  <rect x="62" y="26" width="20" height="14" fill="#FFFFFF"/>
+  <!-- stem, upper: the untouched source -->
+  <polygon points="39,44 57,44 57,58 39,66" fill="#FFFFFF"/>
+  <!-- the tailored cut: crimson side-face depth + realigned red lower stem -->
+  <polygon points="57,62 65,58 65,78 57,82" fill="#7C0808"/>
+  <polygon points="39,70 57,62 57,82 39,82" fill="#E31B23"/>
+  
+</g></g><g transform="translate(84 15.99)">
+  <path transform="translate(0.00 32.01) scale(0.02148 -0.02148)" d="M66 1202V1490H1320V1202H869V0H517V1202Z" fill="#E31B23"/>
+  <path transform="translate(35.78 32.01) scale(0.02148 -0.02148)" d="M792 -20Q591 -20 430.5 69.0Q270 158 176.0 329.0Q82 500 82 744Q82 990 176.0 1161.0Q270 1332 430.5 1421.0Q591 1510 792 1510Q992 1510 1152.5 1421.0Q1313 1332 1406.5 1161.0Q1500 990 1500 744Q1500 499 1406.5 328.0Q1313 157 1152.5 68.5Q992 -20 792 -20ZM792 290Q900 290 978.0 342.0Q1056 394 1098.0 495.5Q1140 597 1140 744Q1140 892 1098.0 994.0Q1056 1096 978.0 1148.0Q900 1200 792 1200Q683 1200 605.0 1147.5Q527 1095 485.0 993.5Q443 892 443 744Q443 597 485.0 496.0Q527 395 605.0 342.5Q683 290 792 290Z" fill="#E31B23"/>
+  <path transform="translate(75.79 32.01) scale(0.02148 -0.02148)" d="M66 1202V1490H1320V1202H869V0H517V1202Z" fill="#111111"/>
+  <path transform="translate(111.56 32.01) scale(0.02148 -0.02148)" d="M47 0 544 1490H1017L1529 0H1133L926 651Q876 814 829.5 997.5Q783 1181 736 1378H815Q770 1180 728.0 996.5Q686 813 639 651L439 0ZM385 317V587H1192V317Z" fill="#111111"/>
+  <path transform="translate(151.42 32.01) scale(0.02148 -0.02148)" d="M469 1490V0H116V1490Z" fill="#111111"/>
+  <path transform="translate(169.99 32.01) scale(0.02148 -0.02148)" d="M116 0V1490H469V288H1092V0Z" fill="#111111"/>
+  <path transform="translate(200.87 32.01) scale(0.02148 -0.02148)" d="M792 -20Q591 -20 430.5 69.0Q270 158 176.0 329.0Q82 500 82 744Q82 990 176.0 1161.0Q270 1332 430.5 1421.0Q591 1510 792 1510Q992 1510 1152.5 1421.0Q1313 1332 1406.5 1161.0Q1500 990 1500 744Q1500 499 1406.5 328.0Q1313 157 1152.5 68.5Q992 -20 792 -20ZM792 290Q900 290 978.0 342.0Q1056 394 1098.0 495.5Q1140 597 1140 744Q1140 892 1098.0 994.0Q1056 1096 978.0 1148.0Q900 1200 792 1200Q683 1200 605.0 1147.5Q527 1095 485.0 993.5Q443 892 443 744Q443 597 485.0 496.0Q527 395 605.0 342.5Q683 290 792 290Z" fill="#111111"/>
+  <path transform="translate(240.88 32.01) scale(0.02148 -0.02148)" d="M116 0V1490H726Q894 1490 1016.0 1429.5Q1138 1369 1203.5 1258.0Q1269 1147 1269 995Q1269 842 1202.0 733.5Q1135 625 1011.0 569.0Q887 513 716 513H327V792H652Q735 792 790.5 814.0Q846 836 874.5 881.0Q903 926 903 995Q903 1065 874.5 1111.0Q846 1157 790.0 1180.5Q734 1204 651 1204H469V0ZM934 0 571 681H949L1321 0Z" fill="#111111"/>
+</g></svg>

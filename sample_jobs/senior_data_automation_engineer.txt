@@ -1,0 +1,26 @@
+Company: StripeFlow Technologies
+Role: Staff Data & Revenue Automation Engineer
+Location: San Francisco, CA (Hybrid)
+
+About the Role:
+We are looking for a Staff Data & Revenue Automation Engineer to own our financial data pipelines, automated payment reconciliation, and internal revenue systems. You will partner closely with Finance, Engineering, and Product Leadership to guarantee accuracy across hundreds of millions in annual payment volume.
+
+Key Responsibilities:
+- Architect and maintain scalable Python and Apache Airflow data pipelines orchestrating daily settlement and ledger reconciliation.
+- Build and optimize Snowflake and dbt data models with strong automated data quality tests and SOX-compliant audit lineage.
+- Develop FastAPI microservices and AWS Lambda workers for real-time payment anomaly detection and payout monitoring.
+- Partner with Finance and FP&A stakeholders to shorten month-end close cycles and surface reliable Looker revenue dashboards.
+- Mentor junior engineers and enforce CI/CD testing gates via GitHub Actions and Docker.
+
+Required Qualifications:
+- 5+ years of experience in data engineering, revenue operations, or financial systems automation.
+- Expert proficiency in Python and SQL (PostgreSQL or Snowflake).
+- Hands-on experience with Apache Airflow, dbt, and Snowflake.
+- Proven track record automating financial reconciliation, Stripe or payment rails settlement, and month-end close workflows.
+- Experience with Docker, AWS, and CI/CD (GitHub Actions).
+
+Preferred Qualifications:
+- Experience with FastAPI, Pydantic, and DuckDB.
+- Familiarity with SOX & audit compliance controls and Looker BI dashboards.
+- Experience mentoring engineers and leading cross-functional operational initiatives.
+- Knowledge of Kubernetes or Kafka for high-throughput event streaming.
