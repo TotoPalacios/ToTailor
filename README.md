@@ -1,6 +1,6 @@
-# ToTailor — Automated Tailored CV Generator
+# ToTailor - Automated Tailored CV Generator
 
-**ToTailor** turns a comprehensive, decoupled career database (`master_profile.yaml` or `.json`) and any target job posting into a verified, **1-page editorial PDF resume** in seconds — complete with gap analysis, strict anti-hallucination Pydantic guardrails, traceable application archiving, and a Light/Dark Preview Dashboard.
+**ToTailor** turns a comprehensive, decoupled career database (`master_profile.yaml` or `.json`) and any target job posting into a verified, **1-page editorial PDF resume** in seconds - complete with gap analysis, strict anti-hallucination Pydantic guardrails, traceable application archiving, and a Light/Dark Preview Dashboard.
 
 ---
 
@@ -61,7 +61,7 @@ python -m totailor generate
 ```
 
 ### 4. Launch the Standalone Desktop App (`ToTailor Studio`)
-No VS Code or browser tabs required — open **ToTailor Studio** as its own standalone desktop window:
+No VS Code or browser tabs required - open **ToTailor Studio** as its own standalone desktop window:
 - **Double-click** `Launch ToTailor.vbs` (silent launch, no console window) or `ToTailor Studio.bat`
 - Or run via CLI:
 ```bash
