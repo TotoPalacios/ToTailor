@@ -3,18 +3,20 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-md text-[12.5px] font-medium tracking-[-0.01em] transition-all duration-150 disabled:pointer-events-none disabled:opacity-45 cursor-pointer select-none",
+  "inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-md text-[12.5px] font-medium tracking-[-0.01em] transition-craft disabled:pointer-events-none disabled:opacity-45 cursor-pointer select-none btn-press",
   {
     variants: {
       variant: {
         default:
-          "bg-primary text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_1px_2px_rgba(0,0,0,0.22)] hover:brightness-110 active:scale-[0.99]",
+          "bg-primary text-primary-foreground shadow-[inset_0_1px_0_rgba(255,255,255,0.10),0_1px_2px_rgba(0,0,0,0.08)] hover:bg-primary-hover active:bg-primary-active specular-primary",
         secondary:
-          "bg-surface-2 text-foreground border border-border shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] hover:bg-surface-3 hover:border-border-strong",
+          "bg-surface-2 text-foreground border border-border shadow-[inset_0_1px_0_rgba(255,255,255,0.04)] hover:bg-surface-3 hover:border-border-strong specular-top",
         outline:
           "border border-border bg-surface-1/60 text-foreground hover:bg-surface-2 hover:border-border-strong",
         ghost:
           "bg-transparent text-muted-foreground hover:text-foreground hover:bg-surface-2/80",
+        destructive:
+          "bg-[var(--brand-soft)] text-brand-text border border-primary/30 hover:bg-primary/10 hover:border-primary/50",
       },
       size: {
         xs: "h-7 px-2.5 text-[11.5px] rounded-[5px]",

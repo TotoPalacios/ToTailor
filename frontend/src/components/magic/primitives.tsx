@@ -40,7 +40,7 @@ export function BorderBeam({ active }: { active: boolean }) {
   return (
     <motion.span
       layoutId="active-template-ring"
-      className="pointer-events-none absolute inset-0 rounded-lg border border-primary bg-primary/[0.04] shadow-[0_0_0_1px_rgba(227,27,35,0.22)]"
+      className="pointer-events-none absolute inset-0 rounded-lg border border-primary bg-primary/[0.04] shadow-[0_0_0_1px_rgba(226,33,28,0.22)]"
       transition={{ type: "spring", stiffness: 420, damping: 34 }}
     />
   );
@@ -64,7 +64,7 @@ export function SpotlightCard({
       }}
       onMouseLeave={() => setPos((p) => ({ ...p, active: false }))}
       className={cn(
-        "relative overflow-hidden rounded-lg border border-border bg-surface-1 text-foreground transition-colors hover:border-border-strong",
+        "relative overflow-hidden rounded-lg border border-border bg-surface-1 text-foreground transition-craft hover:border-border-strong",
         className
       )}
     >
@@ -72,7 +72,7 @@ export function SpotlightCard({
         <div
           className="pointer-events-none absolute -inset-px opacity-10 transition-opacity duration-300"
           style={{
-            background: `radial-gradient(260px circle at ${pos.x}px ${pos.y}px, #E31B23, transparent 72%)`,
+            background: `radial-gradient(260px circle at ${pos.x}px ${pos.y}px, #E2211C, transparent 72%)`,
           }}
         />
       )}

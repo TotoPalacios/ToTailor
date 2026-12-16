@@ -8,23 +8,29 @@
   --color-background: var(--workspace);
   --color-workspace: var(--workspace);
   --color-foreground: var(--text-primary);
+  --color-body: var(--text-body);
   --color-card: var(--surface-1);
   --color-card-foreground: var(--text-primary);
   --color-surface-1: var(--surface-1);
   --color-surface-2: var(--surface-2);
   --color-surface-3: var(--surface-3);
+  --color-popover: var(--popover-bg);
   --color-stage: var(--stage-bg);
 
   --color-primary: var(--brand);
-  --color-primary-foreground: #ffffff;
+  --color-primary-hover: var(--brand-hover);
+  --color-primary-active: var(--brand-active);
+  --color-primary-foreground: #FFFFFF;
   --color-crimson: var(--brand-crimson);
-  --color-stone: var(--warm-stone);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-text: var(--brand-text);
 
   --color-secondary: var(--surface-2);
   --color-secondary-foreground: var(--text-primary);
   --color-muted: var(--surface-2);
   --color-muted-foreground: var(--text-secondary);
   --color-subtle-foreground: var(--text-tertiary);
+  --color-text-muted: var(--text-muted);
 
   --color-border: var(--border-default);
   --color-border-subtle: var(--border-subtle);
@@ -32,66 +38,77 @@
 }
 
 /* ==========================================================================
-   DARK THEME — "Carbon Obsidian" (Linear-grade stepped luminance + Warm Stone)
-   Brand Foundation: #111111, #2B2B1F, #BFBFA8, #E31B23, #7C0808, #FFFFFF
+   DARK THEME — "Obsidian" (TOTOCODE SPEC)
+   Base: #09090A, Cards: #111113, Popovers: #18181B, Text: #FFFFFF/#F4F4F5/#9E9EA9/#63636E
+   Borders: rgba(255,255,255,0.08), Brand: #E2211C / #F24944 for links
    ========================================================================== */
 :root,
 html.dark {
   color-scheme: dark;
-  --app-frame: #090907;
-  --workspace: #11110e;
-  --surface-1: #171713;
-  --surface-2: #1f1f19;
-  --surface-3: #292920;
-  --stage-bg: #0c0c0a;
-  --stage-dot: rgba(191, 191, 168, 0.11);
+  --app-frame: #09090A;
+  --workspace: #09090A;
+  --surface-1: #111113;
+  --surface-2: #18181B;
+  --surface-3: #1F1F23;
+  --popover-bg: #18181B;
+  --stage-bg: #0A0A0B;
+  --stage-dot: rgba(255, 255, 255, 0.04);
 
-  --border-subtle: rgba(191, 191, 168, 0.07);
-  --border-default: rgba(191, 191, 168, 0.13);
-  --border-strong: rgba(191, 191, 168, 0.24);
+  --border-subtle: rgba(255, 255, 255, 0.04);
+  --border-default: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
 
-  --text-primary: #f5f5f2;
-  --text-secondary: #bfbfa8;
-  --text-tertiary: #7d7d6b;
+  --text-primary: #FFFFFF;
+  --text-body: #F4F4F5;
+  --text-secondary: #9E9EA9;
+  --text-tertiary: #63636E;
+  --text-muted: #63636E;
 
-  --brand: #e31b23;
-  --brand-crimson: #7c0808;
-  --brand-soft: rgba(227, 27, 35, 0.13);
-  --brand-text: #ff6b70;
-  --warm-stone: #bfbfa8;
+  --brand: #E2211C;
+  --brand-hover: #C81B17;
+  --brand-active: #A61512;
+  --brand-crimson: #F24944;
+  --brand-soft: rgba(226, 33, 28, 0.12);
+  --brand-text: #FB7185;
 
   --paper-shadow: 0 2px 10px rgba(0, 0, 0, 0.35), 0 24px 64px rgba(0, 0, 0, 0.62);
 }
 
 /* ==========================================================================
-   LIGHT THEME — "Stone & Ink" (Warm Archival Frame + Pure White Sheets)
-   Brand Foundation: #FFFFFF, #BFBFA8, #111111, #2B2B1F, #E31B23, #7C0808
+   LIGHT THEME — "Gallery Paper" (TOTOCODE SPEC)
+   Canvas: #F7F7F8, Cards: #FFFFFF, Inputs: #EFEFF1, Ink: #0A0A0B
+   Secondary: #52525B, Muted: #8E8E98, Borders: rgba(10,10,11,0.08)
+   Brand: #E2211C, Red tint pills: rgba(226,33,28,0.08)
    ========================================================================== */
 html.light {
   color-scheme: light;
-  --app-frame: #e7e5dc;
-  --workspace: #faf9f5;
-  --surface-1: #ffffff;
-  --surface-2: #f1f0e8;
-  --surface-3: #e5e3d8;
-  --stage-bg: #eceae0;
-  --stage-dot: rgba(43, 43, 31, 0.12);
+  --app-frame: #F0F0F2;
+  --workspace: #F7F7F8;
+  --surface-1: #FFFFFF;
+  --surface-2: #EFEFF1;
+  --surface-3: #E4E4E7;
+  --popover-bg: #FFFFFF;
+  --stage-bg: #EFEFF1;
+  --stage-dot: rgba(10, 10, 11, 0.06);
 
-  --border-subtle: rgba(43, 43, 31, 0.07);
-  --border-default: rgba(43, 43, 31, 0.13);
-  --border-strong: rgba(43, 43, 31, 0.25);
+  --border-subtle: rgba(10, 10, 11, 0.04);
+  --border-default: rgba(10, 10, 11, 0.08);
+  --border-strong: rgba(10, 10, 11, 0.16);
 
-  --text-primary: #111111;
-  --text-secondary: #3f3f30;
-  --text-tertiary: #747462;
+  --text-primary: #0A0A0B;
+  --text-body: #18181B;
+  --text-secondary: #52525B;
+  --text-tertiary: #8E8E98;
+  --text-muted: #8E8E98;
 
-  --brand: #dc1820;
-  --brand-crimson: #7c0808;
-  --brand-soft: rgba(227, 27, 35, 0.09);
-  --brand-text: #b81118;
-  --warm-stone: #bfbfa8;
+  --brand: #E2211C;
+  --brand-hover: #C81B17;
+  --brand-active: #A61512;
+  --brand-crimson: #9F1239;
+  --brand-soft: rgba(226, 33, 28, 0.08);
+  --brand-text: #B81118;
 
-  --paper-shadow: 0 1px 4px rgba(17, 17, 17, 0.06), 0 18px 44px rgba(43, 43, 31, 0.14);
+  --paper-shadow: 0 1px 3px rgba(10, 10, 11, 0.08), 0 8px 24px rgba(10, 10, 11, 0.12);
 }
 
 * {
@@ -139,4 +156,93 @@ html.light ::-webkit-scrollbar-thumb {
 }
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(191, 191, 168, 0.4);
+}
+
+
+/* ==========================================================================
+   STUDIO DESIGN TOKENS (TOTOCODE SPEC)
+   ========================================================================== */
+
+/* Print preview paper container - isolated #FFFFFF that never inverts in dark mode */
+.stage-paper {
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+}
+
+/* Cubic-bezier transition utility */
+.transition-craft {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  transition-duration: 250ms;
+}
+
+/* Button press physics - active scale */
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+/* Tabular nums utility for metrics */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Specular highlight for primary CTAs and dark elevated cards */
+.specular-top {
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.10);
+}
+
+/* Specular highlight for #E2211C primary buttons */
+.specular-primary {
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.10), 0 1px 2px rgba(0,0,0,0.08);
+}
+
+/* Origin-aware popover scaling */
+.popover-enter {
+  animation: popoverEnter 0.16s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes popoverEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Concentric border radii helper */
+.radius-concentric-sm {
+  border-radius: calc(4px - 2px); /* inner = outer - padding */
+}
+.radius-concentric-md {
+  border-radius: calc(6px - 3px);
+}
+.radius-concentric-lg {
+  border-radius: calc(8px - 4px);
+}
+
+/* Precision focus ring for primary actions */
+.focus-ring-primary:focus-visible {
+  outline: none;
+  ring: 2px;
+  ring-color: #E2211C;
+  ring-offset: 2px;
+  ring-offset-color: var(--surface-1);
+}
+
+/* Paper elevation shadow with specular */
+.shadow-paper-elevated {
+  box-shadow: 
+    0 2px 8px rgba(0,0,0,0.08),
+    0 8px 24px rgba(0,0,0,0.12),
+    inset 0 1px 0 rgba(255,255,255,0.10);
+}
+
+/* Dark mode specific paper elevation */
+html.dark .shadow-paper-elevated {
+  box-shadow: 
+    0 2px 8px rgba(0,0,0,0.35),
+    0 24px 64px rgba(0,0,0,0.62),
+    inset 0 1px 0 rgba(255,255,255,0.10);
 }

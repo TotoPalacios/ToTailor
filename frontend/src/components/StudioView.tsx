@@ -268,7 +268,7 @@ export function StudioView({
           {generation && (
             <Badge variant="emerald" className="ml-1 shrink-0">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-              {generation.page_count} Page Verified
+              <span className="tabular-nums">{generation.page_count}</span> Page Verified
             </Badge>
           )}
           {recompiling && (
@@ -597,7 +597,7 @@ export function StudioView({
                     <div className="grid grid-cols-3 divide-x divide-border-subtle rounded-lg border border-border bg-surface-1 overflow-hidden">
                       <div className="p-3 space-y-1">
                         <div className="text-[11px] text-subtle-foreground">Overall Fit</div>
-                        <div className="text-[18px] font-semibold tracking-tight leading-none">
+                        <div className="text-[18px] font-semibold tracking-tight leading-none tabular-nums">
                           <NumberTicker value={generation.gap_report.overall_match_score} />
                         </div>
                         <div className="h-1 w-full rounded-full bg-surface-3 overflow-hidden mt-1.5">
@@ -871,7 +871,7 @@ export function StudioView({
                       </div>
                       <div className="p-3 flex items-center justify-between text-[12px]">
                         <span className="text-muted-foreground">Page Count Enforcement</span>
-                        <span className="font-mono font-semibold">
+                        <span className="font-mono font-semibold tabular-nums">
                           {generation.page_count} / 1 page
                         </span>
                       </div>
@@ -966,7 +966,7 @@ export function StudioView({
           </div>
         </aside>
 
-        {/* RIGHT ARCHITECTURAL DRAFTING STAGE */}
+        {/* RIGHT ARCHITECTURAL DRAFTING STAGE - ISOLATED PRINT CANVAS */}
         <section
           ref={stageRef}
           className="flex-1 stage-grid overflow-auto flex items-center justify-center p-5 min-w-0 min-h-0"
@@ -977,17 +977,17 @@ export function StudioView({
               height: `${Math.round(1056 * activeScale)}px`,
               boxShadow: "var(--paper-shadow)",
             }}
-            className="bg-white rounded-[2px] relative overflow-hidden shrink-0 transition-[width,height] duration-150 ease-out"
+            className="stage-paper rounded-[2px] relative overflow-hidden shrink-0 transition-craft"
           >
             {!generation ? (
-              <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-10 text-[#111111] bg-white">
+              <div className="absolute inset-0 flex flex-col items-center justify-center text-center p-10 text-foreground bg-white">
                 {/* Architectural Registration Marks */}
-                <span className="absolute top-5 left-5 w-4 h-4 border-t border-l border-[#BFBFA8]" />
-                <span className="absolute top-5 right-5 w-4 h-4 border-t border-r border-[#BFBFA8]" />
-                <span className="absolute bottom-5 left-5 w-4 h-4 border-b border-l border-[#BFBFA8]" />
-                <span className="absolute bottom-5 right-5 w-4 h-4 border-b border-r border-[#BFBFA8]" />
+                <span className="absolute top-5 left-5 w-4 h-4 border-t border-l border-border" />
+                <span className="absolute top-5 right-5 w-4 h-4 border-t border-r border-border" />
+                <span className="absolute bottom-5 left-5 w-4 h-4 border-b border-l border-border" />
+                <span className="absolute bottom-5 right-5 w-4 h-4 border-b border-r border-border" />
 
-                <div className="w-10 h-10 rounded-lg bg-[#111111] flex items-center justify-center mb-4 shadow-sm overflow-hidden">
+                <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center mb-4 shadow-sm overflow-hidden specular-primary">
                   <svg viewBox="0 0 24 24" className="w-full h-full">
                     <rect width="24" height="24" fill="#111111" />
                     <polygon points="13,0 24,0 24,24 7,24" fill="#7C0808" />
@@ -995,15 +995,15 @@ export function StudioView({
                     <path d="M4 6H12.5V8.4H9.4V18.5H6.9V8.4H4V6Z" fill="#FFFFFF" />
                   </svg>
                 </div>
-                <div className="text-[11px] font-mono uppercase tracking-widest text-[#7C0808] mb-1">
+                <div className="text-[11px] font-mono uppercase tracking-widest text-primary mb-1 tabular-nums">
                   US Letter &middot; 8.5 &times; 11 in
                 </div>
-                <h3 className="text-[17px] font-bold tracking-tight text-[#111111]">
+                <h3 className="text-[17px] font-bold tracking-tight text-foreground">
                   Ready to Compile 1-Page Resume
                 </h3>
-                <p className="text-[12.5px] text-[#3F3F30] max-w-[300px] mt-1.5 leading-relaxed">
+                <p className="text-[12.5px] text-muted-foreground max-w-[300px] mt-1.5 leading-relaxed">
                   Review or paste a target job description in the left inspector, then press{" "}
-                  <span className="font-mono font-semibold text-[#111111]">Ctrl+Enter</span> to
+                  <span className="font-mono font-semibold text-foreground tabular-nums">Ctrl+Enter</span> to
                   generate a guardrailed PDF.
                 </p>
               </div>

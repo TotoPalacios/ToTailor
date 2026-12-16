@@ -8,7 +8,7 @@ export const Input = React.forwardRef<
   <input
     ref={ref}
     className={cn(
-      "flex h-8 w-full rounded-md border border-border bg-surface-1 px-2.5 py-1 text-[12.5px] text-foreground placeholder:text-subtle-foreground focus:outline-none focus:border-border-strong focus:ring-2 focus:ring-primary/15 transition-all",
+      "flex h-8 w-full rounded-md border border-border bg-surface-1 px-2.5 py-1 text-[12.5px] text-foreground placeholder:text-subtle-foreground focus:outline-none focus:border-border-strong focus:ring-2 focus:ring-primary/15 transition-craft",
       className
     )}
     {...props}
@@ -23,7 +23,7 @@ export const Textarea = React.forwardRef<
   <textarea
     ref={ref}
     className={cn(
-      "flex w-full rounded-md border border-border bg-surface-1 px-3 py-2 text-[12.5px] text-foreground placeholder:text-subtle-foreground focus:outline-none focus:border-border-strong focus:ring-2 focus:ring-primary/15 transition-all resize-y leading-relaxed",
+      "flex w-full rounded-md border border-border bg-surface-1 px-3 py-2 text-[12.5px] text-foreground placeholder:text-subtle-foreground focus:outline-none focus:border-border-strong focus:ring-2 focus:ring-primary/15 transition-craft resize-y leading-relaxed",
       className
     )}
     {...props}
@@ -38,7 +38,7 @@ export const Select = React.forwardRef<
   <select
     ref={ref}
     className={cn(
-      "flex h-8 w-full rounded-md border border-border bg-surface-1 px-2.5 py-1 text-[12px] font-medium text-foreground focus:outline-none focus:border-border-strong focus:ring-2 focus:ring-primary/15 transition-all cursor-pointer",
+      "flex h-8 w-full rounded-md border border-border bg-surface-1 px-2.5 py-1 text-[12px] font-medium text-foreground focus:outline-none focus:border-border-strong focus:ring-2 focus:ring-primary/15 transition-craft cursor-pointer",
       className
     )}
     {...props}
